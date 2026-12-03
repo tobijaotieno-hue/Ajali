@@ -11,10 +11,15 @@ Ajali! provides a localized digital solution that allows citizens to instantly r
 # Team Members
 
 Tobijah
+
 Roony
+
 Ashley
-Mohamed 
+
+Mohamed
+
 Eugene
+
 
 ## Tech Stack
 
